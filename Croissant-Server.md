@@ -1,5 +1,3 @@
-Croissant-Server wiki!
-
 ## Main page 
 <img src="https://user-images.githubusercontent.com/54060444/86153587-e43f3180-bb3c-11ea-8e7b-cc9ed1d22c80.png" width="55%" height="35%">
 
