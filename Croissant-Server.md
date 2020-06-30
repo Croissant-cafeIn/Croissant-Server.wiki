@@ -20,8 +20,8 @@
 ## Register menu
 <img src="https://user-images.githubusercontent.com/54060444/86153611-ea351280-bb3c-11ea-9d51-3101de0941e0.png" width="55%" height="35%">
 
-## 
-<img src="" width="55%" height="35%">
+## Store Detail
+<img src="https://user-images.githubusercontent.com/54060444/86153626-ed300300-bb3c-11ea-9072-d775d57b85aa.png" width="55%" height="35%">
 
 ## 
 <img src="" width="55%" height="35%">
